@@ -1,0 +1,5 @@
+modelo;n_estimators;max_depth;min_samples_leaf;max_features;max_samples;n_features;global_rmse_wm2;global_mae_wm2;global_r2;est_rmse_wm2;est_mae_wm2;est_r2;total_folhas;memoria_mb;inferencia_ms_100k;tempo_treino_teste_s
+RF Baseline (100 arv, 42 vars);100;18;10;0,33;0,15;42;109,0;78,01;0,864;116.85 ± 30.10;84.52 ± 22.56;0.8387 ± 0.0865;2826269;388,15;469,0;352,2
+NSGA-III Max Precisao;17;17;23;0,694;0,047;23;110,91;79,22;0,8592;118.49 ± 28.86;85.46 ± 21.47;0.8345 ± 0.0854;118223;16,24;74,2;26,7
+NSGA-III Compromisso 4D (Eleito);15;13;96;0,523;0,0109;18;115,49;83,63;0,8473;123.29 ± 28.53;90.17 ± 21.84;0.8219 ± 0.0858;7241;1,0;32,5;4,3
+NSGA-III Ultraleve;15;6;137;0,506;0,0101;19;125,0;91,12;0,8211;132.68 ± 28.66;97.75 ± 22.19;0.7927 ± 0.1083;857;0,12;21,3;3,5
